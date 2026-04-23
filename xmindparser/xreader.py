@@ -99,9 +99,7 @@ def xmind_content_to_etree(content):
 
 
 def xmind_xml_to_etree(xml_path):
-    with open(xml_path) as f:
-        content = f.read()
-        return xmind_content_to_etree(content)
+    pass
 
 
 def comments_of(node):
@@ -172,9 +170,7 @@ def note_of(node):
 
 
 def debug_node(node, comments):
-    s = ET.tostring(node)
-    logger.debug("{}: {}".format(comments, s))
-    return s
+    pass
 
 
 def maker_of(topic_node):

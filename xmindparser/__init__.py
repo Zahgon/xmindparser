@@ -77,13 +77,7 @@ def is_xmind_zen(file_path):
 
 def get_xmind_zen_builtin_json(file_path):
     """Read internal content.json from xmind zen file."""
-    name = "content.json"
-    with ZipFile(file_path) as xmind:
-        if name in xmind.namelist():
-            content = xmind.open(name).read().decode("utf-8")
-            return json.loads(content)
-
-        raise AssertionError("Not a xmind zen file type!")
+    pass
 
 
 def _get_out_file_name(xmind_file, suffix):
